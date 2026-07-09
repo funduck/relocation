@@ -1,0 +1,3 @@
+# Proposed values from workflows/update-criteria.md, pending review.
+# Never committed — output/ is the source of truth once review-changes.md applies them.
+.scratch/

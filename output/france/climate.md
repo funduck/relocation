@@ -1,0 +1,5 @@
+# France — Climate / heat
+
+**Value:** July average high 25°C (Paris).
+**Source 1 (date):** Current Results — average July high temperatures, Europe — https://www.currentresults.com/Weather/Europe/Cities/temperature-july.php
+**Source 2 (date):** Copernicus — European summer 2025 review — https://climate.copernicus.eu/european-summer-2025-hot-west-and-south-dry-southeast
