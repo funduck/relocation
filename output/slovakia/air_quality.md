@@ -1,4 +1,4 @@
-# <Country> — Air quality (PM2.5)
+# <Country> — Air pollution (PM2.5)
 
 **Value:**
 **Source 1 (date):**

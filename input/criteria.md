@@ -10,7 +10,7 @@
 * is_school_education_free: Is school education free for residents
 * childcare_cost_availability: Childcare cost & availability + international-school cost/availability
 * quality_of_healthcare: Quality of healthcare
-* air_quality: Air quality (PM2.5)
+* air_quality: Air pollution (PM2.5)
 * climate: Climate — recent max average daily temperature (avoid heatwaves)
 * job_market: Job market for the profession described in `input/background.md` + typical net salary + can-you-work-in-English
 * daily_life_english_viability: Daily-life English viability (reported factor, not a filter)

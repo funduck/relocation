@@ -1,7 +1,7 @@
-# Air quality (PM2.5)
+# Air pollution (PM2.5)
 
 **Key:** `air_quality`
-**Section:** `## Air quality (PM2.5)`
+**Section:** `## Air pollution (PM2.5)`
 **Value shape:** `PM2.5 <N> µg/m³ (<capital>, <year> annual mean). <Above | Below> WHO guideline of 5 µg/m³.`
 
 ## Normalization

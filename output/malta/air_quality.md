@@ -1,4 +1,4 @@
-# Malta — Air quality (PM2.5)
+# Malta — Air pollution (PM2.5)
 
 **Value:** Low (good) — IQAir reports a −24% improvement in 2025.
 **Source 1 (date):** IQAir World Air Quality Report 2025 — https://www.iqair.com/world-air-quality-report

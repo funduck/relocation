@@ -1,4 +1,4 @@
-# France — Air quality (PM2.5)
+# France — Air pollution (PM2.5)
 
 **Value:** Moderate.
 **Source 1 (date):** EEA — Europe's air quality status 2024 — https://www.eea.europa.eu/en/analysis/publications/europes-air-quality-status-2024

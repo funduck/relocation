@@ -8,7 +8,7 @@ No scoring, ranking, weighting, or recommendation is applied. This is a side-by-
 
 ## Summary table
 
-| Country | Route availability | Time to PR | Time to citizenship | Language for citizenship | Dual citizenship | Effective tax | Rent (1BR city centre) | School level (PISA) | Free schooling | Childcare | Healthcare | Air quality | Climate (Jul avg high) | Job market | English (daily life) |
+| Country | Route availability | Time to PR | Time to citizenship | Language for citizenship | Dual citizenship | Effective tax | Rent (1BR city centre) | School level (PISA) | Free schooling | Childcare | Healthcare | Air pollution | Climate (Jul avg high) | Job market | English (daily life) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Austria | No DNV; EU Blue Card (€55,678/yr) | 5 yrs | 10 yrs | German B2 | No (renounce) | Top 55% (50% from €104,859); expat 20% allowance needs Austrian employer | €1,254/mo | 486 | Yes | — | Strong | Moderate | 27°C | Decent (German needed) | Less than NL/PT tier |
 | Belgium | No true DNV; EU Blue Card (€68,815/yr) | 5 yrs | 5 yrs | B1 + civics | Yes | Top ~53–54%; BBIB/RSII 35% allowance needs Belgian employer | €1,321/mo | 486 | Yes | — | Strong | Low (good) | 23°C | Moderate | Moderate |

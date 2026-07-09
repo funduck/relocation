@@ -1,4 +1,4 @@
-# Bulgaria — Air quality (PM2.5)
+# Bulgaria — Air pollution (PM2.5)
 
 **Value:** Higher (worse) — flagged among countries with highest pollution-related mortality.
 **Source 1 (date):** EEA — Europe's air quality status 2024 — https://www.eea.europa.eu/en/analysis/publications/europes-air-quality-status-2024
