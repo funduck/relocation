@@ -1,6 +1,7 @@
-# <Country> — Job market & net salary
+# Romania — Job market & net salary
 
-**Value:**
-**Source 1 (date):**
-**Source 2 (date):**
-**Notes:**
+**Value:** Large, mature backend market — Bucharest, Cluj, and Iași have deep outsourcing/nearshoring and product-company ecosystems (EA, Qualcomm, AMD and many mid-size product shops), with strong Node.js and growing Go demand. Typical gross €38-42k/yr for a senior (13+ yrs) backend engineer at a local/mid-market employer (levels.fyi/Payscale-style aggregator figures of $70-90k/yr are skewed toward large multinational offices and are treated as an upper bound, per the aggregator-bias pitfall), net ~€1,950/mo (Romania's uncapped 35% employee social-contribution burden — CAS 25% + CASS 10% — pulls net well below the flat 10% income-tax rate alone would suggest; see `effective_tax_for_individuals`). English-only roles: viable — English is described as the most common foreign language among Romanian developers, and BestJobs.ro (English-language site) plus most eJobs.ro/EuroTechJobs IT postings are written and conducted in English without a Romanian-language requirement.
+
+**Source 1 (2026):** Alcor, "Romanian Developers in 2026: Fresh Data on Salaries, Benefits & Pitfalls" and devjob.ro, "NodeJS Developer salary in Romania" (local salary-platform data, more representative than global aggregators) — https://alcor.com/romanian-developers-benefits-pitfalls-rates-insights/ and https://devjob.ro/en/salaries/NodeJS/all/all
+**Source 2 (2026):** Paylab.ro, "Salary Romania, Go developer, Information Technology" — https://www.paylab.ro/en/salaryinfo/information-technology/go-developer
+**Notes:** On a DNV this criterion is nearly irrelevant — Romania's digital-nomad regime is explicitly limited to non-tax-residents (<183 days/yr) working for foreign employers with no Romanian clients, so no local labour-market access applies for a true relocation (see `effective_tax_for_individuals`, which flags this DNV route as not usable for a household intending to actually settle). Blue Card cross-check: `route_availability.md` for Romania is not yet populated, so researched independently — the 2026 EU Blue Card salary threshold is RON 8,620 gross/month (effective 13 Feb 2025, ≈€20,800/yr at ~4.97 RON/EUR, per Fragomen, accessed 2026), well below the €38-42k senior estimate — the Blue Card route is realistic, not theoretical, in Romania. As a Russian national, no general private-sector IT restriction is expected; see `notes_for_particular_nationality`, not deep-dived here.

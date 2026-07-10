@@ -1,6 +1,14 @@
-# <Country> — Route availability
+# Croatia — Route availability
 
-**Value:**
-**Source 1 (date):**
-**Source 2 (date):**
+**Value:** DNV: yes, €3,912/mo threshold (family of 3). Blue Card: yes, €2,070/mo (~€24,846/yr) threshold. Route time counts toward PR: DNV no, Blue Card yes.
+
+**Source 1 (date):** Croatian Ministry of Interior (MUP) — Temporary stay of digital nomads, accessed 2026-07-09 — https://mup.gov.hr/aliens-281621/temporary-stay-of-digital-nomads-286853/286853
+**Source 2 (date):** European Commission Migration & Home Affairs — EU Blue Card in Croatia, accessed 2026-07-09 — https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/eu-blue-card/eu-blue-card-croatia_en
+
 **Notes:**
+- DNV threshold: MUP's official page states the base minimum is €3,622.50/month net (single applicant, 2026 figure indexed to 120%/2.5x of average net salary and updated each spring per Narodne novine — most recently NN 3/26, March 2026), plus 10% of the average monthly net salary (~€144.90) per additional family member. For a family of 3 (spouse + 1 child = 2 additional members) this is ≈ €3,912/month. Savings alternative: €43,470 (12mo) / €65,205 (18mo) lump sum, per MUP.
+- DNV duration: max 18 months (extendable up to 6 months if initial grant was shorter). Sources are inconsistent on the mandatory gap before reapplying (90 days per MUP-derived summaries, 6 months per some law-firm blogs) — flagged as TODO, not load-bearing for this criterion.
+- DNV time toward PR: MUP's Long-Term Residence and Permanent Stay page (https://mup.gov.hr/aliens-281621/stay-and-work/long-term-residence-and-permanent-stay/281682, accessed 2026-07-09) does not explicitly list digital nomad stay as qualifying or excluded; secondary sources (e.g. https://mandracchio-capital.com/croatia-digital-nomad-visa/, accessed 2026-07-09) state DNV time does not count and a mandatory break interrupts continuity. Treat DNV-not-counting as reasonably confident but not government-explicit.
+- Blue Card threshold: EU Commission page cites the last officially confirmed figure as EUR 24,845.64/yr (EUR 2,070.47/mo gross) for 2023; thresholds are indexed annually (1.5x average gross annual salary) so the 2026 figure is likely higher (~€2,300/mo per unofficial estimates) but no official 2026 update was found — flagged as TODO to re-verify closer to application time.
+- Blue Card time toward PR: MUP confirms long-term residence requires 5 uninterrupted years; EU Blue Card holders qualify per home-affairs.ec.europa.eu and MUP's highly-qualified-worker page. No Croatia-specific acceleration below 5 years was found.
+- Bulgaria-first mobility: Under the revised EU Blue Card Directive (2021/1883, transposition deadline Nov 2023), a Blue Card holder resident in Bulgaria for 12 months can move to Croatia under simplified intra-EU mobility rules (down from the old 18 months) — EUR-Lex https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021L1883, accessed 2026-07-09. Time already spent in Bulgaria on the Blue Card counts toward Croatia's 5-year EU Long-Term Residence clock via the Blue Card's cross-member-state cumulation rule (Directive 2003/109/EC as amended) — see BAMF explainer https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/MobilitaetEU/MobilitaetBlaueKarteEU/mobilitaet-blauekarteeu-node.html, accessed 2026-07-09.

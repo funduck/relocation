@@ -1,6 +1,6 @@
-# <Country> — Quality of healthcare
+# Romania — Quality of healthcare
 
-**Value:**
-**Source 1 (date):**
-**Source 2 (date):**
-**Notes:**
+**Value:** Universal, insurance-based (CNAS) — Blue Card holders (employed, registered residence) enrol in CNAS via employer contributions; DNV holders need private insurance, CNAS enrolment for them is voluntary. Numbeo Health Care Index 56.4 (2026 mid-year).
+**Source 1 (2026-07-09):** Numbeo, Health Care Index by Country, 2026 Mid-Year — https://www.numbeo.com/health-care/rankings_by_country.jsp
+**Source 2 (2026):** CNAS registration guidance for foreign residents and Romania Digital Nomad Visa insurance requirement — https://www.euraxess.gov.ro/romania/information-assistance/health-insurance ; https://wise.com/gb/blog/romania-digital-nomad-visa
+**Notes:** CNAS (National Health Insurance House) is Romania's statutory, insurance-based system. Blue Card holders working for a Romanian employer are registered with CNAS through employer/employee contributions once their residence permit is granted, giving them statutory access. Digital Nomad Visa applicants must instead hold private medical insurance valid in Romania with minimum €30,000 coverage for the full visa period; CNAS enrolment for self-employed/nomad-visa holders is voluntary (paid contribution, reported around €390/year), so DNV holders are not automatically in the statutory system and commonly carry private insurance for actual care quality. Romania's public system is noted in sources as comparatively underfunded (~5% of GDP), which may affect wait times, though no quantified figure was found. National level; regional variation (Bucharest vs. rural) not quantified in sources reviewed.

@@ -1,6 +1,7 @@
-# <Country> — Job market & net salary
+# Slovakia — Job market & net salary
 
-**Value:**
-**Source 1 (date):**
-**Source 2 (date):**
-**Notes:**
+**Value:** Moderate-sized backend market centred on Bratislava (IBM, Dell, Accenture and other multinational delivery/shared-service centres, plus a smaller local product scene); JavaScript/Node.js is well represented, Go less commonly advertised as a standalone requirement. Typical gross €50-52k/yr for a senior (8+ yrs) backend/JS developer, net ~€3,000/mo for the family (2026 four-bracket progressive schedule 19%/25%/30%/35% plus 9.4% capped social insurance + 5% uncapped health insurance; see `effective_tax_for_individuals`). English-only roles: viable in the multinational/outsourcing segment — roughly three-quarters of Slovak IT professionals are reported to speak English, and a dedicated "Non-Slovak-speaking jobs in Slovakia" community/database exists specifically for this niche — but this is a minority of the overall market, not the norm at Slovak-owned local firms.
+
+**Source 1 (2026):** ERI SalaryExpert, "Developer JavaScript Salary in Slovakia" — senior-level (8+ yrs) JavaScript developer average €51,666/yr — https://www.salaryexpert.com/salary/job/developer-javascript/slovakia
+**Source 2 (2026):** Alcor, "Slovak Developers: Benefits, Rates & IT Market Overview" — general senior developer compensation context (~$55k/yr) and market composition (multinational shared-service centres) — https://alcor.com/slovak-developers-benefits-rates-it-market-overview/
+**Notes:** On a DNV this criterion is not applicable at all — Slovakia has no digital-nomad visa (`effective_tax_for_individuals` confirms none exists); a remote-for-foreign-employer arrangement there would run on a standard residence route (self-employment/business permit), not local hiring, so local labour-market depth is moot unless the Blue Card path is used. Blue Card cross-check: `route_availability.md` for Slovakia is not yet populated, so researched independently — the 2026 threshold is 1.2x the national average gross annual salary for the prior year (effective 15 Jul 2024, per Fragomen, accessed 2026); Slovakia's average gross salary was roughly €1,527/month in 2024, so the threshold is approximately €22,000/yr — the €50-52k senior estimate clears this comfortably, so the Blue Card route is realistic. As a Russian national, no general private-sector IT restriction is expected; see `notes_for_particular_nationality`, not deep-dived here.

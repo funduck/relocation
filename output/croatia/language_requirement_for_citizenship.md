@@ -1,6 +1,6 @@
-# <Country> — Language requirement for citizenship
+# Croatia — Language requirement for citizenship
 
-**Value:**
-**Source 1 (date):**
-**Source 2 (date):**
-**Notes:**
+**Value:** Croatian B1, + test of Croatian culture and constitutional/social order (combined language + culture/civics exam).
+**Source 1 (2026-07-09 accessed):** Ministarstvo unutarnjih poslova (MUP) — "Koji je redovit način stjecanja hrvatskog državljanstva?" — https://mup.gov.hr/drzavljanstvo-281594/koji-je-redovit-nacin-stjecanja-hrvatskog-drzavljanstva/281902
+**Source 2 (2021-01-22):** Narodne novine 6/2021 — Pravilnik o načinu provjere poznavanja hrvatskog jezika i latiničnog pisma, hrvatske kulture i društvenog uređenja u postupcima stjecanja hrvatskog državljanstva, Art. 2 — https://narodne-novine.nn.hr/clanci/sluzbeni/2021_01_6_124.html
+**Notes:** Official regulation (NN 6/2021, Art. 2) specifies "najmanje B1 stupnja znanja hrvatskog jezika" (at least B1) as the accepted certificate level, and the same exam/certification process covers knowledge of Croatian culture and the constitutional/social order — there is no separately named civics test. Some secondary/blog sources claim B2 for citizenship vs. B1 for permanent residence (stalni boravak); this is NOT confirmed by the official regulation, which sets B1 uniformly for the language-certificate route to citizenship. Proficiency can also be shown via a diploma from Croatian-language education, or (for certain long-term refugee/pre-1991-resident categories, not applicable to a 38-year-old Russian national) via a simplified declaration. No age-based exemption applies to this user.

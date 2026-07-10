@@ -1,6 +1,7 @@
-# <Country> — Job market & net salary
+# Cyprus — Job market & net salary
 
-**Value:**
-**Source 1 (date):**
-**Source 2 (date):**
-**Notes:**
+**Value:** Concentrated but real backend market centred on Limassol's fintech/iGaming/forex cluster (heavy Node.js and general backend hiring) plus a smaller Nicosia corporate/SaaS scene; Go is present but less common than Node.js/Java. Typical gross €50-55k/yr for a senior (13+ yrs) backend engineer, net ~€3,500/mo (standard tax treatment; could rise to ~€4,000+/mo if the household qualifies for Cyprus's 50%-exemption expat regime, which only applies to salaries above €55,000 — see `effective_tax_for_individuals`). English-only roles: viable — Greek is reported as not required for most IT/fintech roles.
+
+**Source 1 (2026):** Ergazo.com, "Software Developer Salaries in Cyprus: What You Can Actually Expect to Earn in 2026" and SaviorHire, "Software Engineer Salaries & Hiring Costs in Cyprus in 2026" (senior software engineer $92,400-$138,600, noted as skewed toward Limassol fintech/iGoing pay, so treated as an upper bound rather than typical) — https://ergazo.com/cy/en-gb/blog/software-developer-salaries-in-cyprus-what-you-can-actually-expect-to-earn-in-2026 and https://www.saviorhire.com/post/software-developer-salaries-in-cyprus
+**Source 2 (2026):** Effective_tax_for_individuals.md (Cyprus) via PwC Tax Summaries — the €55,000/yr threshold at which the 50% employment-income exemption becomes available is itself evidence that this is roughly where "senior" pay clusters in the Cyprus tax/expat-policy design — https://taxsummaries.pwc.com/cyprus/individual/taxes-on-personal-income
+**Notes:** On a DNV this criterion is largely moot — Cyprus's Digital Nomad Visa requires income from foreign sources/clients, so no local labour-market access is used or needed (see `effective_tax_for_individuals`). Blue Card cross-check: `route_availability.md` for Cyprus is not yet populated, so researched independently — the 2026 EU Blue Card salary threshold is €43,632/yr gross (~1.4x national average, per Fragomen and GK Law Firm, accessed 2026), comfortably below the €50-55k senior estimate — the Blue Card route is realistic, not merely theoretical, for this profile. As a Russian national, no general private-sector IT restriction is expected, though iGaming/fintech compliance roles occasionally run enhanced due diligence — see `notes_for_particular_nationality`, not deep-dived here.

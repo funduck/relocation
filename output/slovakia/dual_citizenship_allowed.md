@@ -1,6 +1,6 @@
-# <Country> — Dual / multiple citizenship allowed
+# Slovakia — Dual / multiple citizenship allowed
 
-**Value:**
-**Source 1 (date):**
-**Source 2 (date):**
-**Notes:**
+**Value:** Yes — Slovakia does not require a naturalizing foreigner to renounce prior citizenship as a condition of naturalization, for any nationality including Russian. No exemption list needed; there is no general renunciation requirement to naturalize.
+**Source 1 (date):** Wikipedia, "Slovak nationality law," accessed 2026-07-09 — https://en.wikipedia.org/wiki/Slovak_nationality_law
+**Source 2 (date):** ZIP Citizenship, "Does Slovak law allow double citizenship?," published 2025-08-10, accessed 2026-07-09 — https://zip-citizenship.sk/does-slovak-law-allow-double-citizenship/
+**Notes:** Important distinction (do not confuse the two directions): (1) Naturalization INTO Slovak citizenship (Act No. 40/1993 Z.z.) requires 8 years' continuous permanent residence, clean criminal record, and Slovak language/civics proficiency, but has no clause requiring release from the applicant's existing (Russian) citizenship — so a Russian national naturalizing in Slovakia keeps Russian citizenship as far as Slovak law is concerned. (2) Separately, Slovak law restricts *Slovak citizens* from voluntarily acquiring another citizenship — a Slovak who does so automatically loses Slovak citizenship (§9), with 2022 reforms (Act on Slovaks living abroad) letting Slovak citizens who acquire a foreign citizenship keep Slovak citizenship if they have lived 5+ years in that other country, or acquired the second nationality by birth/descent/marriage. That second rule concerns Slovaks losing their citizenship abroad, not a Russian applicant naturalizing in Slovakia, and is out of scope here. Primary legal text (zakonypreludi.sk, mzv.sk) could not be fetched directly (403 errors); relied on the two secondary summaries above, which agree with each other and with the general search consensus.

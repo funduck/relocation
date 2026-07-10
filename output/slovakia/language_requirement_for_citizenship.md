@@ -1,6 +1,6 @@
-# <Country> — Language requirement for citizenship
+# Slovakia — Language requirement for citizenship
 
-**Value:**
-**Source 1 (date):**
-**Source 2 (date):**
-**Notes:**
+**Value:** Slovak B1 (functional oral/written proficiency; no separate civics exam beyond the language interview).
+**Source 1 (2026-07-09 accessed):** Zákon č. 40/1993 Z.z. o štátnom občianstve Slovenskej republiky (consolidated text), §7(1)(h) and §8(6) — https://zakony.judikaty.info/predpis/zakon-40/1993
+**Source 2 (2026-07-09 accessed):** IOM Migration Information Centre (Slovakia) — "Conditions for Granting Slovak Citizenship (Naturalization)" — https://mic.iom.sk/en/citizenship/conditions-for-granting-slovak-citizenship-naturalization.html
+**Notes:** Slovak law does not itself cite a CEFR letter grade — §7(1)(h)/§8(6) require "ovládanie slovenského jazyka slovom aj písmom" (command of Slovak, spoken and written), assessed by a 3-member commission at the district office via: conversation about personal/general topics, reading a randomly chosen newspaper article aloud, and writing a summary of it within 30 minutes; knowledge of Slovak history/culture is folded into the same conversation rather than a separate named test. Secondary legal-practice sources (e.g., aksamec.sk, mobilecollege.eu) consistently map this functional standard to roughly B1 CEFR, so B1 is used as the Value with this caveat flagged. Exam is waived for applicants under 14, over 65, or with disabilities preventing testing (not applicable, age 38). Do not confuse this with the A2 language requirement under Act 404/2011 on the Residence of Foreigners, which governs a different (long-term residence) status, not citizenship.

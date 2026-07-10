@@ -1,6 +1,6 @@
-# <Country> — Quality of healthcare
+# Slovakia — Quality of healthcare
 
-**Value:**
-**Source 1 (date):**
-**Source 2 (date):**
-**Notes:**
+**Value:** Universal, insurance-based (public health insurance, ~4% contribution) — Blue Card holders (employed) enrolled in statutory system; no dedicated DNV route, so nomads typically hold commercial/private insurance under a self-employment residence permit. Numbeo Health Care Index 58.2 (2026 mid-year).
+**Source 1 (2026-07-09):** Numbeo, Health Care Index by Country, 2026 Mid-Year — https://www.numbeo.com/health-care/rankings_by_country.jsp
+**Source 2 (2026):** Slovakia EU Blue Card / temporary residence guidance (IOM Migration Information Center) and Slovakia digital nomad guide — https://mic.iom.sk/en/residence/temporary-residence/236-modra-karta-eu-2.html ; https://enomads.eu/blog/slovakia-digital-nomad-visa-2026
+**Notes:** Slovakia has no dedicated Digital Nomad Visa; non-EU remote workers typically apply for a temporary residence permit for self-employment via a trade license. Blue Card holders working for a Slovak employer earning at least minimum wage are required to be in the compulsory public health-insurance system. Individuals not yet eligible for public coverage (e.g., during initial residence-permit processing, or self-employed nomads outside employer-based insurance) commonly rely on commercial/private health insurance instead of the statutory system. Numbeo figure is a perception score, not an outcomes measure; no quantified wait-time data found. National level; regional variation not addressed in sources reviewed.

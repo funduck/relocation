@@ -1,6 +1,6 @@
-# <Country> — School education free for residents
+# Cyprus — School education free for residents
 
-**Value:**
-**Source 1 (date):**
-**Source 2 (date):**
-**Notes:**
+**Value:** Yes, free for residents (private/international schools extra); no residence permit itself required to enrol, only a residential address in the school's catchment district, and enrolment windows are narrow (Jan–Feb).
+**Source 1 (2025):** Eurydice — Cyprus, Funding in Education — https://eurydice.eacea.ec.europa.eu/eurypedia/cyprus/funding-education
+**Source 2 (2025):** Cyprus Ministry of Education and Culture, Pupils' registration/transfer in Public Primary Schools — https://www.moec.gov.cy/dde/en/infoserv_primary_registrations.html
+**Notes:** Compulsory education runs from age ~4 years 8 months to 15 (end of lower secondary); free public education extends further, to age 18 (end of upper secondary). No registration or tuition fees are levied at public schools — financed centrally from the state budget with no school-level fee autonomy. Children of foreign nationals (EU and third-country) have the same enrolment rights as Cypriot citizens; a residence permit is not itself a prerequisite, but a residential address in the relevant education district is, and enrolment for the following school year typically opens only in a limited January–February window, so late arrivals may need to negotiate placement outside that window. Language of instruction is Greek; English is taught as a second language from grade 1, but source material found did not detail a formal state-run reception/immersion class system comparable to Croatia's or Romania's — worth flagging as a possible gap for non-Greek-speaking children.

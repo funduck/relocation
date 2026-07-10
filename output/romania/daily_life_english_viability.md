@@ -1,6 +1,7 @@
-# <Country> — Daily-life English viability
+# Romania — Daily-life English viability
 
-**Value:**
-**Source 1 (date):**
-**Source 2 (date):**
-**Notes:**
+**Value:** Romanian is the sole language of administration — forms, legal texts, and municipal/immigration/tax office business are conducted in Romanian, with English not reliably available outside Bucharest and Cluj, so expats commonly need certified Romanian translations of documents and often a translator for in-person appointments. EF EPI 2025: 605, Very High (rank #11 globally).
+
+**Source 1 (date):** EF English Proficiency Index 2025 (published Nov 2025) — https://www.ef.com/wwen/epi/
+**Source 2 (date):** Special Eurobarometer 540 "Europeans and their Languages" (2024) — 16.3% of Romanians report being able to hold a conversation in English, the lowest of these 5 countries — https://europa.eu/eurobarometer/surveys/detail/2979
+**Notes:** Romanian bureaucracy is also structurally fragmented (narrow-competency clerks, largely non-digitized procedures), compounding the language barrier for non-Romanian speakers (Life in Romania expat guide, 2024, https://lifeinromania.eu/romanian-bureaucracy-offices/). Romania shows the widest gap in this group between EF EPI (Very High, #11 globally) and Eurobarometer's population-wide conversational-English share (16.3%, well below the EU average of 35.5%): EF EPI's sample is self-selected, motivated test-takers (concentrated in cities and among younger/educated people), so it says little about the English skills of the average person a foreigner meets at a town hall or public clinic — treat it as an index of that subgroup, not a measurement of daily-life usability.

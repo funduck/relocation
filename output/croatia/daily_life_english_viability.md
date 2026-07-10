@@ -1,6 +1,7 @@
-# <Country> — Daily-life English viability
+# Croatia — Daily-life English viability
 
-**Value:**
-**Source 1 (date):**
-**Source 2 (date):**
-**Notes:**
+**Value:** Croatian is the sole language of official business — town halls, notaries, tax offices, and public healthcare administration operate in Croatian, and older or small-town officials often do not speak English, though it is widely used informally with younger staff and in major cities/coastal tourist areas. EF EPI 2025: 617, Very High (rank #2 globally).
+
+**Source 1 (date):** EF English Proficiency Index 2025 (published Nov 2025) — https://www.ef.com/wwen/epi/
+**Source 2 (date):** Special Eurobarometer 540 "Europeans and their Languages" (2024) — 34.3% of Croatians report being able to hold a conversation in English — https://europa.eu/eurobarometer/surveys/detail/2979
+**Notes:** Bureaucracy is conducted in Croatian by law; expats routinely need a translator or Croatian-speaking companion for notary/town-hall/healthcare-admin appointments outside Zagreb, Split, or Dubrovnik (Green-Acres expat guide, 2024, https://www.green-acres.hr/en/blog/language-barrier-croatia-english-expats). EF EPI's #2 global rank is a large positive outlier versus the Eurobarometer conversational-English figure (34.3%, near the EU average); this gap reflects the EF EPI sample being self-selected, motivated online test-takers (skewed young/urban), not a representative cross-section of the population dealing with daily bureaucracy — treat EF EPI as an index of a self-selected subgroup, not a population measurement.

@@ -1,6 +1,7 @@
-# <Country> — Daily-life English viability
+# Cyprus — Daily-life English viability
 
-**Value:**
-**Source 1 (date):**
-**Source 2 (date):**
-**Notes:**
+**Value:** Cyprus is a functional exception among these five: as a former British colony, English remains widely used in daily and official life alongside Greek (the sole official language) — road signs are bilingual, banks and hospitals routinely operate in English, and many laws/contracts still exist in English, though official government paperwork is formally in Greek and a Greek translation of documents is always accepted (an English one is not always). EF EPI 2025: 537, Moderate (rank #40 globally).
+
+**Source 1 (date):** EF English Proficiency Index 2025 (published Nov 2025), Cyprus country page — https://www.ef.com/wwen/epi/regions/europe/cyprus/
+**Source 2 (date):** Special Eurobarometer 540 "Europeans and their Languages" (2024) — 66.5% of Cypriots report being able to hold a conversation in English, the highest of these 5 countries — https://europa.eu/eurobarometer/surveys/detail/2979
+**Notes:** Cyprus's colonial-administration legacy makes it the outlier in this group: unlike the other four, English functions as a widely-used quasi-administrative language, not just a foreign language taught in schools (ChatsControl residence-permit guide, 2024, https://chatscontrol.com/blog/residence-permit-cyprus-document-translation-english-or-greek). Even so, Greek remains the only official language and the legally safe choice for filings. EF EPI's Moderate band (537) looks low relative to the 66.5% conversational-English figure and Cyprus's reputation as anglophone; this likely reflects EF EPI's skew toward younger, motivated online test-takers rather than the broader population fluent from decades of English-medium administration and tourism — read EF EPI as an index of that self-selected subgroup, not a direct measure of daily-life usability.

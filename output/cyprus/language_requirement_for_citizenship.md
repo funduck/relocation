@@ -1,6 +1,6 @@
-# <Country> — Language requirement for citizenship
+# Cyprus — Language requirement for citizenship
 
-**Value:**
-**Source 1 (date):**
-**Source 2 (date):**
-**Notes:**
+**Value:** Greek B1, + Knowledge of Cyprus Culture exam.
+**Source 1 (2026-07-09 accessed):** Ministry of Interior — Civil Registry and Migration Department, "Acquisition of Cypriot Citizenship By Naturalization (due to years of residence)" (Form M127) — https://www.gov.cy/moi/en/documents/acquisition-of-cypriot-citizenship-by-naturalization-due-to-years-of-residence-form-m127/
+**Source 2 (2026-07-09 accessed):** Ministry of Education, Sport and Youth — Examination Service (administers the Greek Language Certificate Exam and the Knowledge of Cyprus Culture exam) — https://www.moec.gov.cy/ypexams/en/examinations.html
+**Notes:** Since the 2023 naturalisation-law reform, the standard route (7 years' legal residence within the preceding 10, incl. 12 continuous months immediately before applying) requires a Certificate of Success in Greek at CEFR B1, issued by the Ministry of Education's Examination Service, plus a separate "Knowledge of Cyprus Culture" exam (contemporary political/social reality, history). A reduced-residence fast-track exists for highly-skilled workers (3 years' residence with B1 Greek, or 4 years with only A2 Greek) — this is a residence-period trade-off, not the standard citizenship Value, so not used here. A May 2024 amendment waives the language certificate for holders of a Greek-medium school/degree certificate — not applicable to this user (English B2, no Greek).

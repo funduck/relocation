@@ -1,6 +1,7 @@
-# <Country> — Daily-life English viability
+# Slovenia — Daily-life English viability
 
-**Value:**
-**Source 1 (date):**
-**Source 2 (date):**
-**Notes:**
+**Value:** Slovene is the sole official and national language by constitution and by the 2004 Public Use of the Slovene Language Act, which requires national and local authorities to communicate in Slovene, so municipal offices, healthcare administration, and legal/official paperwork are conducted in Slovene; English is nonetheless common in urban and professional settings. EF EPI: not included in the 2025 edition (below the minimum test-taker threshold for that year); Eurobarometer is the primary comparable figure below.
+
+**Source 1 (date):** Special Eurobarometer 540 "Europeans and their Languages" (2024) — 45.2% of Slovenians report being able to hold a conversation in English, the highest of the four EU countries in this group (behind Cyprus) — https://europa.eu/eurobarometer/surveys/detail/2979
+**Source 2 (date):** Wikipedia, "Languages of Slovenia," and Wikipedia, "EF English Proficiency Index" (accessed 2026), confirming the constitutional/legal status of Slovene and that Slovenia does not appear in the EF EPI 2025 country table — https://en.wikipedia.org/wiki/Languages_of_Slovenia ; https://en.wikipedia.org/wiki/EF_English_Proficiency_Index
+**Notes:** EF EPI 2025 covers 123 countries with a 400-test-taker minimum; Slovenia (a small population) evidently fell below that threshold or was otherwise excluded, so no current EF EPI score/band can be reported for it — this is a data-availability gap, not a proficiency judgment. Eurobarometer's 45.2% figure is the more defensible comparable number here and is itself a self-reported conversational-ability measure (not a tested skill level), distinct from EF EPI's self-selected test-taker index used for the other four countries — direct comparison across countries should account for this source difference.

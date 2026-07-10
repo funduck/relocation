@@ -1,6 +1,6 @@
-# <Country> — Air pollution (PM2.5)
+# Slovenia — Air pollution (PM2.5)
 
-**Value:**
-**Source 1 (date):**
-**Source 2 (date):**
-**Notes:**
+**Value:** PM2.5 17 µg/m³ (Ljubljana, 2024 annual mean). Above WHO guideline of 5 µg/m³ (~3.4x); within EU's current legal limit of 20 µg/m³ but above the 2030 revised limit of 10 µg/m³.
+**Source 1 (date):** Search-engine summary citing 2024 data, accessed 2026-07-09 (exact publisher page not yet confirmed — likely IQAir or EEA-derived; TODO verify direct source URL) — https://www.iqair.com/slovenia/osrednjeslovenska/ljubljana
+**Source 2 (date):** European Data Journalism Network, "Fine particles in the air: Ljubljana among the most polluted European cities" (date unconfirmed) — https://www.europeandatajournalism.eu/cp_data_news/fine-particles-in-the-air-ljubljana-among-the-most-polluted-european-cities/
+**Notes:** The 17 µg/m³ figure and "3.4x WHO guideline" framing came from a search-engine synthesis rather than a directly fetched page (WebFetch hit its session limit before the source page itself could be opened and quoted) — treat as provisional pending direct confirmation. Station type (urban background vs. roadside) not confirmed. TODO: verify directly via IQAir Ljubljana page or EEA "Europe's air quality status 2024/2025" report, and check for winter heating-season seasonal variance.

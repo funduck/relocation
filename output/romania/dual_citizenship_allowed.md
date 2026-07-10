@@ -1,6 +1,6 @@
-# <Country> — Dual / multiple citizenship allowed
+# Romania — Dual / multiple citizenship allowed
 
-**Value:**
-**Source 1 (date):**
-**Source 2 (date):**
-**Notes:**
+**Value:** Yes — Romania does not require renunciation of prior citizenship for naturalization, for any nationality, including Russian. No exemption list needed; the non-renunciation rule is general.
+**Source 1 (date):** Autoritatea Națională pentru Cetățenie (National Authority for Citizenship), overview of Law 21/1991 provisions on renunciation/dual citizenship, accessed 2026-07-09 (via search of cetatenie.just.ro content; the ANC site returned intermittent 503 errors on direct fetch) — https://cetatenie.just.ro/articolul-27-2/
+**Source 2 (date):** Wikipedia, "Romanian nationality law," accessed 2026-07-09 — https://en.wikipedia.org/wiki/Romanian_nationality_law
+**Notes:** Law 21/1991 (Romanian Citizenship Law) does not condition naturalization on giving up the applicant's existing citizenship, and does not compel renunciation afterward either — Article 10 explicitly allows even restoration cases to keep the foreign nationality. Standard naturalization requires 8 years' legal residence in Romania (5 years if married to a Romanian citizen), language proficiency, and other integration criteria, but no release-from-prior-citizenship step. Caveat noted by ANC materials: Romania's permissiveness does not bind Russia — the applicant must separately confirm that Russia does not treat acquisition of a foreign passport as automatic loss of Russian citizenship (Russia does not, as a general matter, but this is a Russian-law question, out of scope for this criterion). Distinct from Romania's separate citizenship-by-descent/redobândire ("Moldovan"/ex-Romanian-territory) pathways, which are not applicable to a Russian national with no Romanian ancestry.

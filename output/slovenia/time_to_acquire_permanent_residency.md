@@ -1,6 +1,11 @@
-# <Country> — Time to permanent residency
+# Slovenia — Time to permanent residency
 
-**Value:**
-**Source 1 (date):**
-**Source 2 (date):**
+**Value:** 5 years (EU Blue Card → national permanent residence permit, "dovoljenje za stalno prebivanje"), of which the last 2 years must be spent continuously in Slovenia.
+**Source 1 (last edited 12 Jun 2026):** GOV.SI, "Entry and residence" — https://www.gov.si/en/topics/entry-and-residence/
+**Source 2 (2026):** europa.eu "Your Europe" — Permanent residence (after 5 years) for EU nationals — https://europa.eu/youreurope/citizens/residence/documents-formalities/eu-nationals-permanent-residence/index_en.htm
 **Notes:**
+- Measured from the first legal residence permit to eligibility to *apply* for Slovenia's permanent residence permit. Slovenia's national permanent-residence permit is the practical PR status for third-country nationals (rather than a separately named "EU Long-Term Residence" document); the 5-year requirement aligns with the EU baseline.
+- EU Blue Card route (relevant given the household's route options): a Blue Card holder can obtain the permanent residence permit after 5 years of continuous and legal EU residence, provided the last 2 years were spent continuously in Slovenia. Time accrued under a Blue Card in another member state (e.g. Bulgaria) is included in the 5-year total per this rule — directly supports counting prior Bulgarian Blue Card time.
+- General (non-Blue-Card) route: 5 years of continuous legal stay in Slovenia on a temporary residence permit, sufficient means of subsistence, and health insurance. As of 1 Nov 2024, applicants must also pass a Slovene A2-level language exam.
+- Absence limits: up to 6 months absence per calendar year is tolerated; a single absence of up to 12 consecutive months is allowed for defined important reasons (illness, study, posting abroad, etc.) without breaking continuity.
+- Slovenia introduced (per a Nov 2025 government news item referenced on the gov.si site) a "temporary residence permit for digital nomads," but no detail on whether that time counts toward the 5-year PR clock was available in the fetched content — flagged as Not researched — TODO; if DNV is the operative route for Slovenia, confirm the interaction separately since it appears to be a newly introduced permit type.

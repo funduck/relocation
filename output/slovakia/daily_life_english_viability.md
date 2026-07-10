@@ -1,6 +1,7 @@
-# <Country> — Daily-life English viability
+# Slovakia — Daily-life English viability
 
-**Value:**
-**Source 1 (date):**
-**Source 2 (date):**
-**Notes:**
+**Value:** Slovak is the constitutionally mandated sole official language for state and municipal communication, so official business at government offices, healthcare administration, and notaries is conducted in Slovak; English usage in daily life is otherwise reasonably common among younger and urban residents. EF EPI 2025: 606, Very High (rank #10 globally).
+
+**Source 1 (date):** EF English Proficiency Index 2025 (published Nov 2025) — https://www.ef.com/wwen/epi/
+**Source 2 (date):** Special Eurobarometer 540 "Europeans and their Languages" (2024) — 29.8% of Slovaks report being able to hold a conversation in English — https://europa.eu/eurobarometer/surveys/detail/2979
+**Notes:** Slovakia's constitution and language law establish Slovak as the sole official language for state communication (Wikipedia, "Slovak language," accessed 2026); detailed country-specific reporting on English availability inside individual government offices was not found and would need dedicated follow-up. As with the other four countries, EF EPI's Very High rank (#10 globally, score 606) sits well above the Eurobarometer conversational-English share (29.8%, below the EU average of 35.5%) — a sign the EF EPI sample of self-selected online test-takers is not representative of the general population an expat encounters in daily bureaucracy; treat it as an index, not a population measurement.

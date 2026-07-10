@@ -1,6 +1,12 @@
-# <Country> — Time to permanent residency
+# Cyprus — Time to permanent residency
 
-**Value:**
-**Source 1 (date):**
-**Source 2 (date):**
+**Value:** 5 years (Blue Card → EU Long-Term Residence permit); Blue Card holders may alternatively reach an accelerated national track after 33 months if additional conditions are met.
+**Source 1 (2026):** GK Law Firm, "Cyprus permanent residency: How to get it in 2026" — https://gk-lawfirm.com/practice-areas/immigration-law/cyprus-permanent-residency/
+**Source 2 (2026):** Koufettas Law, "Cyprus Permanent Residency 2026: All 6 Routes Compared" — https://koufettaslaw.com/cyprus-permanent-residency-all-routes-compared/
 **Notes:**
+- Government source (gov.cy Ministry of Interior "Residence Cards" page) was attempted but returned HTTP 403 to automated fetch; content not independently verified against the official page. Treat the two law-firm sources above as Source 1/2 per repo rules (no second government source found accessible).
+- Measured from first legal residence permit to eligibility to *apply* for the EU Long-Term Residence permit (Directive 2003/109/EC status), which requires 5 continuous years of legal residence on a qualifying permit.
+- Qualifying permits: work permits (including Blue Card), family reunification, self-employment, "company of foreign interests" permits. Non-qualifying: student visas, seasonal-worker, asylum-seeker status, diplomatic/international-organization permits.
+- Absence limits: no single absence over 6 consecutive months, and no more than 10 months total absence across the 5-year period.
+- Blue Card specific: time already spent under an EU Blue Card in another member state (e.g. Bulgaria) counts toward the 5-year EU Long-Term Residence clock in Cyprus, per Blue Card Directive mobility rules cited by sources. Separately, Blue Card holders reportedly have access to an accelerated national permanent-residence-adjacent track after 33 months if extra conditions (documented in law-firm materials) are satisfied — this is distinct from the 5-year EU Long-Term Residence status and was not verified against a primary government source; flagged as needing confirmation.
+- Cyprus's Digital Nomad Visa was not confirmed as an in-scope qualifying route for PR in the sources found; no specific statement located on whether DNV time counts toward the 5-year clock. Given DNV is generally a separate non-work residence category in most EU states, treat as likely non-qualifying pending confirmation — TODO if DNV is the intended route for Cyprus.

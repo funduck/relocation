@@ -1,6 +1,6 @@
-# <Country> — Language requirement for citizenship
+# Romania — Language requirement for citizenship
 
-**Value:**
-**Source 1 (date):**
-**Source 2 (date):**
-**Notes:**
+**Value:** Romanian B1, + citizenship interview (Romanian language, history, geography, culture, Constitution) before the National Authority for Citizenship (ANC).
+**Source 1 (2026-07-09 accessed):** Autoritatea Națională pentru Cetățenie (ANC) — official site and communiqué on accepted language-competency certificates for citizenship files — https://cetatenie.just.ro/ and https://cetatenie.just.ro/comunicat-privind-certificatele-de-competenta-lingvistica-acceptate-in-dosarele-de-cetatenie/
+**Source 2 (2026-07-09 accessed):** Institutul Limbii Române (ILR) — "Teste pentru verificarea cunoștințelor de limbă română destinate cetățenilor străini" — https://www.ilr.ro/teste-pentru-verificarea-cunostintelor-de-limba-ro/
+**Notes:** Only language certificates issued by specific bodies named in law are accepted in citizenship files: Romanian universities' accredited "Preparatory Year in Romanian Language" programs, the Romanian Language Institute (ILR), the Romanian Cultural Institute, or Romanian cultural institutes abroad — attesting a level of at least B1 CEFR (A1/A2 certificates are explicitly not accepted). Separately, all naturalization applicants undergo an interview testing knowledge of the Romanian language plus Romanian history, geography, culture, and the Constitution — this is an interview, not a separately branded/named civics exam. Proof of ≥3 years of schooling conducted in Romanian is an alternative to the language certificate.

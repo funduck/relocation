@@ -1,6 +1,6 @@
-# <Country> — School education free for residents
+# Slovakia — School education free for residents
 
-**Value:**
-**Source 1 (date):**
-**Source 2 (date):**
-**Notes:**
+**Value:** Yes, free for residents (private/international schools extra); no standardised national reception-class programme — Slovak-language support and adaptation time depend on the individual school/municipality.
+**Source 1 (2025):** Eurydice — Slovakia, Early Childhood and School Education Funding — https://eurydice.eacea.ec.europa.eu/national-education-systems/slovakia/early-childhood-and-school-education-funding
+**Source 2 (2024):** IOM Migration Information Centre (Slovakia), "Education in Slovakia" — https://mic.iom.sk/en/social-issues/education/266-education-in-slovakia.html
+**Notes:** Compulsory school attendance lasts 10 years (ages 6–16); free primary and secondary education is guaranteed by the constitution and funded from the state budget on a per-pupil normative basis. Children of foreign nationals legally resident in Slovakia (any residence permit, not just permanent) can study at state schools free of charge, including free basic textbook loans. Enrolment happens once a year, typically in April, for the September start, administered by the local municipality and generally based on catchment district — documentation and exact process vary by municipality. Basic and advanced Slovak-language courses are organised for foreign children to reduce the language barrier, and schools are expected to allow an adaptation period with a supporting teacher, but there is no single nationally standardised reception/immersion-class system — support varies school to school.

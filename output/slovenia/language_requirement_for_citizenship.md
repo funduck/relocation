@@ -1,6 +1,6 @@
-# <Country> — Language requirement for citizenship
+# Slovenia — Language requirement for citizenship
 
-**Value:**
-**Source 1 (date):**
-**Source 2 (date):**
-**Notes:**
+**Value:** Slovenian A2, no separate civics/integration test.
+**Source 1 (2026-07-09 accessed):** Zakon o državljanstvu Republike Slovenije (ZDRS), Art. 10 point 5 (consolidated text, PISRS) — https://pisrs.si/pregledPredpisa?id=ZAKO13
+**Source 2 (2015-10-21):** jezikovna-politika.si — summary of ZDRS Art. 10(5) "osnovna raven" (basic level) Slovenian-language requirement for naturalization — https://jezikovna-politika.si/pravice-dolznosti-010%EF%BB%BF/
+**Notes:** ZDRS Art. 10(5) requires "znanje slovenskega jezika za sporazumevanje v vsakdanjem življenju" (knowledge sufficient for everyday communication), certified by passing a Slovenian-language exam at the "osnovna raven" (basic level), which corresponds to CEFR A2 per language-policy commentary and exam providers (e.g., Ljudska univerza exam listings for "osnovna raven (A2)"). The law does not prescribe a separate culture/civics knowledge test — language is the sole integration requirement for standard naturalization. Exemptions exist for those who completed primary/secondary/tertiary schooling in Slovenia, or (age 60+ with 15 years' residence) can prove oral-only communication — none apply to this user (age 38, no Slovenian schooling).

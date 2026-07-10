@@ -1,6 +1,13 @@
-# <Country> — Route availability
+# Slovakia — Route availability
 
-**Value:**
-**Source 1 (date):**
-**Source 2 (date):**
+**Value:** DNV: no. Blue Card: yes, ~€2,059/mo (~€24,708/yr) threshold, 1.2x average wage. Route time counts toward PR: DNV n/a, Blue Card yes.
+
+**Source 1 (date):** European Commission Migration & Home Affairs — EU Blue Card in Slovakia, accessed 2026-07-09 — https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/eu-blue-card/eu-blue-card-slovakia_en
+**Source 2 (date):** IOM Migration Information Centre (Slovakia) — EU Blue Card, accessed 2026-07-09 — https://mic.iom.sk/en/residence/temporary-residence/236-modra-karta-eu-2.html
+
 **Notes:**
+- Slovakia has NO dedicated digital nomad visa. The closest available route for a remote worker/freelancer is a self-employment temporary residence permit (based on a trade licence, "živnostenský list"), which is a business/self-employment route, not a DNV, and grants Slovak labour-market/self-employment access rather than status tied to a foreign employer — out of scope per the DNV definition ("remote work for a foreign employer, no local labour-market access"). No official minimum income figure is published for this self-employment route; informal guidance suggests ~€2,000+/month recommended, but this is not an authoritative government threshold. Recorded as "DNV: no" per the criterion's scope, not an evaluation of the self-employment alternative.
+- Blue Card threshold: 1.2x the average monthly wage in the Slovak national economy (or just the average wage, unmultiplied, for applicants who graduated within the last 3 years), based on the prior calendar year's Statistical Office figure. Last officially confirmed base figure found: EUR 1,430/month average wage for 2023 (giving 2023 threshold ≈ €1,716/month). The Statistical Office publishes updated average-wage data annually; a precise 2026-effective figure (based on 2025 average wage) was not found in official sources during this research — using the 2023 baseline escalated at typical ~4-5%/yr Slovak wage growth as a rough estimate of ≈€1,900-2,000/month (~€22,800-24,000/yr) for 2026, but this is NOT an official figure — flagged TODO, re-verify exact current threshold with the Statistical Office of the Slovak Republic (statistics.sk) or MV SR before relying on it.
+- Blue Card participation: Slovakia fully participates in the revised EU Blue Card Directive (2021/1883); only Denmark and Ireland opted out EU-wide.
+- Blue Card time toward PR: per IOM Migration Information Centre, Blue Card holders qualify for permanent residence after 5 years of continuous residence as Blue Card holders (in Slovakia or other EU member states), provided at least the last 2 years immediately before applying were in Slovakia. Standard non-Blue-Card residents also reach permanent residence after 5 years, so no major acceleration beyond the cross-member-state cumulation benefit. Citizenship generally follows 8 years of residence.
+- Bulgaria-first mobility: under the revised EU Blue Card Directive (2021/1883), a Bulgaria-based Blue Card holder can move to Slovakia after 12 months (down from 18) under simplified intra-EU mobility rules — EUR-Lex https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021L1883, accessed 2026-07-09. Time already spent in Bulgaria on the Blue Card counts toward Slovakia's 5-year permanent-residence clock, per the cross-member-state cumulation described above (2 of the last 5 years must be in Slovakia).

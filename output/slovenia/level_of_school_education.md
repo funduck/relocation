@@ -1,6 +1,6 @@
-# <Country> — School education level
+# Slovenia — School education level
 
-**Value:**
-**Source 1 (date):**
-**Source 2 (date):**
-**Notes:**
+**Value:** OECD PISA 2022 average 485.
+**Source 1 (date):** World Population Review, PISA Scores by Country (accessed 2026-07-09) — https://worldpopulationreview.com/country-rankings/pisa-scores-by-country
+**Source 2 (date):** FactsMaps, PISA 2022 Worldwide Ranking (accessed 2026-07-09) — https://factsmaps.com/pisa-2022-worldwide-ranking-average-score-of-mathematics-science-and-reading-2/
+**Notes:** Mean of PISA 2022 mathematics (485), science (500), and reading (469) scores = 484.7, rounded to 485. OECD average across the three domains in PISA 2022 was approximately 441 — reference context only, not a ranking. PISA 2025 results are not yet published (initial results expected September 2026); PISA 2022 remains the most recent cycle.

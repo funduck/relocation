@@ -1,6 +1,7 @@
-# <Country> — Job market & net salary
+# Croatia — Job market & net salary
 
-**Value:**
-**Source 1 (date):**
-**Source 2 (date):**
-**Notes:**
+**Value:** Small but active backend market; Zagreb hosts outsourcing/nearshoring firms plus a growing local product/fintech scene using Go and Node.js, alongside heavy Java/.NET incumbency. Typical gross €40-45k/yr for a senior (13+ yrs) backend engineer, net ~€2,300/mo. English-only roles: viable (international/outsourcing firms and product companies hire in English), but many local-client-facing product companies still prefer or require Croatian.
+
+**Source 1 (2026):** MojaPlaca.hr, "Salary Croatia — Go developer, Information Technology" and "Backend developer, Information Technology" — 80% of Go developers earn between €1,152 and €3,981 net/month; broader ICT category average gross ~€2,067/month — https://www.mojaplaca.hr/en/salaryinfo/information-technology/go-developer and https://www.mojaplaca.hr/en/salaryinfo/information-technology
+**Source 2 (2026):** Lemon.io, "Software Developer Salary in Croatia 2026" — strong-senior Croatian devs cost ~$44.20/hr on average (~40-45% below US/Canada rates); ShaCodes/Glassdoor Zagreb senior-backend listings corroborate the same range — https://lemon.io/rate-calculator/croatia/ and https://www.glassdoor.com/Salaries/zagreb-croatia-senior-backend-developer-salary-SRCH_IL.0,14_IM1333_KO15,39.htm
+**Notes:** On the Digital Nomad Visa route this criterion barely matters — the user works remotely for a foreign employer, has no local labour-market access, and Croatia's DNV explicitly forbids working for Croatian entities (see `effective_tax_for_individuals`). It bites only if the household later pursues a standard work/Blue Card route. Blue Card cross-check: `route_availability.md` for Croatia is not yet populated, so this was researched independently — the EU Blue Card salary threshold for Croatia in 2026 is reported at ~€43,632/yr gross (1.5x national average) by wheretoemigrate.io/VisaAtlas-type sources (accessed 2026), which sits right at or slightly below the €40-45k senior-salary estimate above — i.e. the Blue Card route is realistic but not comfortably clear of the bar for a local-market (non-remote-priced) senior role; a foreign-employer/remote salary would clear it easily. As a Russian national, no defence/public-sector restriction is expected for private-sector backend roles — see `notes_for_particular_nationality` for any nuance, not deep-dived here.

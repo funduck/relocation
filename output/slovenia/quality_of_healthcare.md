@@ -1,6 +1,6 @@
-# <Country> — Quality of healthcare
+# Slovenia — Quality of healthcare
 
-**Value:**
-**Source 1 (date):**
-**Source 2 (date):**
-**Notes:**
+**Value:** Universal, insurance-based (ZZZS, 13.45% of gross salary) — Blue Card holders enrolled in ZZZS by employer from the start of employment; DNV holders excluded from ZZZS, private insurance (min €30,000) mandatory. Numbeo Health Care Index 66.2 (2026 mid-year).
+**Source 1 (2026-07-09):** Numbeo, Health Care Index by Country, 2026 Mid-Year — https://www.numbeo.com/health-care/rankings_by_country.jsp
+**Source 2 (2026):** ZZZS (Health Insurance Institute of Slovenia) guidance and Slovenia Digital Nomad Visa insurance requirement — https://www.zzzs.si/en/accessing-healthcare-in-slovenia/ ; https://citizenremote.com/visas/slovenia-digital-nomad-visa/
+**Notes:** ZZZS is Slovenia's compulsory, insurance-based statutory system, funded by combined employer/employee contributions (13.45% of gross salary). Blue Card holders, once employed under a Slovenian contract, are registered in ZZZS by their employer on the start date of work — full statutory access. Digital Nomad Visa holders are required to hold private/international health insurance valid in Slovenia with at least €30,000 coverage for the full stay and are not automatically enrolled in ZZZS; they can only access ZZZS if they separately pay into it, which is not standard for DNV holders. Numbeo figure is a perception score, not clinical outcomes; no quantified wait-time data found in these sources. National/Ljubljana-level; regional variation not addressed in sources reviewed.

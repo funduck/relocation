@@ -1,6 +1,6 @@
-# <Country> — Quality of healthcare
+# Cyprus — Quality of healthcare
 
-**Value:**
-**Source 1 (date):**
-**Source 2 (date):**
-**Notes:**
+**Value:** Universal, insurance-based (GESY/GHS) — Blue Card holders (employed, valid permit) can register for GESY via contributions; DNV holders cannot access GESY and must hold private insurance. Numbeo Health Care Index 56.6 (2026 mid-year).
+**Source 1 (2026-07-09):** Numbeo, Health Care Index by Country, 2026 Mid-Year — https://www.numbeo.com/health-care/rankings_by_country.jsp
+**Source 2 (2026):** Cyprus GESY eligibility guidance and Cyprus Digital Nomad Visa insurance guidance — https://philippoulaw.com/articles/gesy-cyprus-general-health-system ; https://digicare-insurance.com/blog/health-insurance-cyprus-digital-nomad-visa
+**Notes:** GESY (General Healthcare System) is Cyprus's statutory insurance-based scheme. Non-EU nationals legally employed with a valid work/residence permit (i.e., Blue Card holders) can register for and access GESY once resident. Digital Nomad Visa applicants must show private insurance with at least €30,000 coverage at application time and cannot use GESY to satisfy this requirement — GESY registration only becomes possible after residency is granted, and Cyprus immigration rules require DNV holders to keep private "Plan A" insurance regardless of later GESY registration, so the statutory system is not their primary coverage. Numbeo score is a perception index, not clinical outcomes; no quantified wait-time data found in these sources. National/Nicosia-level; regional variation not addressed in sources reviewed.

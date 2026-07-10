@@ -1,6 +1,6 @@
-# <Country> — School education free for residents
+# Slovenia — School education free for residents
 
-**Value:**
-**Source 1 (date):**
-**Source 2 (date):**
-**Notes:**
+**Value:** Yes, with caveats, free for residents (private/international schools extra); free tuition for a temporary-residence-permit holder's child generally requires the resident parent to be working and living in Slovenia (vs. automatic for permanent residents), and enrolment is tied to a February deadline for the following school year.
+**Source 1 (2025):** Eurydice — Slovenia, Support Measures for Learners in Early Childhood and School Education — https://eurydice.eacea.ec.europa.eu/national-education-systems/slovenia/support-measures-learners-early-childhood-and-school-education
+**Source 2 (2025):** 2Slovenia, "International education in Slovenia" — https://www.2slovenia.eu/you-and-your-family/international-education-in-slovenia/
+**Notes:** Basic education (ages 6–15, single-structure "osnovna šola") is compulsory and publicly funded under the Constitution and the Organisation and Financing of Education Act; public/concession schools may not charge fees. Children of foreign citizens residing in Slovenia have the right to basic and upper-secondary education "under the same conditions" as Slovenian citizens. However, expat-guide sources indicate a practical caveat relevant to DNV/Blue Card dependants: free schooling for a foreigner's child is described as applying where the child (or parent) has permanent residence, OR where the parent works and lives in the country (i.e., an employed temporary-residence/Blue Card holder's working status covers the free-tuition condition) — this nuance is not spelled out on Eurydice/ministry pages and should be treated as a caveat rather than a hard restriction. Enrolment for the following school year runs in February in the district of residence. Schools organise Slovenian-language classes/courses for pupils whose first language isn't Slovenian and may adapt teaching methods, assessment timing and grade placement for migrant students, per 2024 Ministry guidelines on inclusion of children from different linguistic/cultural backgrounds.

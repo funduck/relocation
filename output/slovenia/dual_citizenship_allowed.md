@@ -1,6 +1,6 @@
-# <Country> — Dual / multiple citizenship allowed
+# Slovenia — Dual / multiple citizenship allowed
 
-**Value:**
-**Source 1 (date):**
-**Source 2 (date):**
-**Notes:**
+**Value:** No — a Russian national must, as the default rule, provide proof of release from Russian citizenship to naturalize in Slovenia. Exemption list: EU citizens (where reciprocity exists with the other state), spouses of Slovenian citizens, stateless persons, applicants whose home-country law causes automatic loss of citizenship upon Slovenian naturalization, applicants whose home country doesn't process release requests in a reasonable time or refuses release/treats voluntary acquisition of foreign citizenship as disloyalty, minors, Slovenian expatriates/former citizens (Article 12 "extraordinary naturalization" cases), and refugees. Russia is **not named** on this list and does not generically qualify under the reciprocity or automatic-loss clauses (Russian law does not strip citizenship upon naturalizing elsewhere), so ordinary Russian applicants fall outside the exemptions.
+**Source 1 (date):** Government of Slovenia (GOV.SI), "Citizenship," accessed 2026-07-09 — https://www.gov.si/en/topics/citizenship/
+**Source 2 (date):** Wikipedia, "Slovenian nationality law," accessed 2026-07-09 — https://en.wikipedia.org/wiki/Slovenian_nationality_law
+**Notes:** This is a proof-of-release requirement (not merely a renunciation declaration) under the ordinary naturalization track of the Citizenship Act of the Republic of Slovenia — a stricter bar than a self-declared renunciation. The Article 12 "extraordinary naturalization" route (exceptional contribution to Slovenia, decided by government) does allow retention of the previous citizenship, but that is a discretionary, merit-based exception rather than something available to an ordinary applicant. Could not directly fetch the full statutory text (refworld.org returned 403) — relied on the official GOV.SI summary plus Wikipedia as corroboration; both describe the same exemption categories, and neither lists Russia among them.

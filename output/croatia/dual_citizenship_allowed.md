@@ -1,6 +1,6 @@
-# <Country> — Dual / multiple citizenship allowed
+# Croatia — Dual / multiple citizenship allowed
 
-**Value:**
-**Source 1 (date):**
-**Source 2 (date):**
-**Notes:**
+**Value:** No — a Russian national must renounce/be released from Russian citizenship before or upon naturalizing in Croatia. Exemption list (descendants of Croatian emigrants, "national interest" cases, former Croatian citizens who renounced Croatian citizenship to practice a profession abroad, ethnic Croats/former Yugoslav citizens who left before 8 Oct 1991, spouses of Croatian citizens exempted from residence/language/renunciation) does **not** include Russian nationals as such.
+**Source 1 (date):** Expat in Croatia, "All possible bases of applying for Croatian citizenship," accessed 2026-07-09 (guide updated for 2025/2026 law) — https://www.expatincroatia.com/apply-citizenship-croatia/
+**Source 2 (date):** Wikipedia, "Croatian nationality law," accessed 2026-07-09 — https://en.wikipedia.org/wiki/Croatian_nationality_law
+**Notes:** Article 8(1)(2) of the Law on Croatian Citizenship requires ordinary naturalization applicants to be "released from foreign citizenship, or submit proof that they will acquire release if granted Croatian citizenship." A softer fallback exists: if Russia refuses release or sets conditions that cannot reasonably be met, a signed statement of intent to renounce Russian citizenship (conditional on the Croatian grant) can substitute — this is proof-of-release-preferred, self-declaration-as-fallback, not a free pass. None of the standard exemption categories (Croatian descent, marriage to a Croatian citizen, ex-Yugoslav/ethnic-Croat pre-1991 emigrants) apply to a Russian national with no Croatian ancestry, so renunciation (or the release-impossible fallback) is required in practice.

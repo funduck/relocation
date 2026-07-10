@@ -1,6 +1,6 @@
-# <Country> — School education free for residents
+# Croatia — School education free for residents
 
-**Value:**
-**Source 1 (date):**
-**Source 2 (date):**
-**Notes:**
+**Value:** Yes, free for residents (private/international schools extra); Croatian-language preparatory classes required for non-Croatian-speaking children before mainstream placement.
+**Source 1 (2025):** Eurydice — Croatia, Early Childhood and School Education Funding — https://eurydice.eacea.ec.europa.eu/eurypedia/croatia/early-childhood-and-school-education-funding
+**Source 2 (2024):** Expat In Croatia, "How to enroll or transfer your child to a Croatian school" — https://www.expatincroatia.com/enroll-transfer-child-croatian-school/
+**Notes:** Compulsory primary/lower-secondary education (ages 6–15, 8 years, "osnovna škola") is free of tuition for any child legally resident in Croatia (prebivalište or boravište), regardless of citizenship — this explicitly covers children on temporary residence permits (e.g. family reunification with a work-permit holder). Enrolment is tied to residence address/catchment area; parents should enrol within roughly 2 weeks (max 30 days by law) of establishing residence, needing proof of residency and the child's birth certificate. Schools are legally obliged to provide a minimum of 70 hours of preparatory Croatian-language instruction for children with insufficient Croatian, with a placement test afterward to move into regular classes (repeated if not passed); Zagreb runs a structured preparatory-course system with dedicated groups of 2–15 students. Books/meals/transport are separate from tuition and not covered by this criterion.

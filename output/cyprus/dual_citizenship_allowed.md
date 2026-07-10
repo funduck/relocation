@@ -1,6 +1,6 @@
-# <Country> — Dual / multiple citizenship allowed
+# Cyprus — Dual / multiple citizenship allowed
 
-**Value:**
-**Source 1 (date):**
-**Source 2 (date):**
-**Notes:**
+**Value:** Yes — Cyprus does not require renunciation of prior citizenship for naturalization, for any nationality, including Russian. No exemption list is needed because there is no general renunciation requirement to be exempted from.
+**Source 1 (date):** Cyprus Ministry of Interior, Civil Registry Section, "Cypriot Citizenship / Nationality," accessed 2026-07-09 — https://www.gov.cy/moi/en/ministry/departments/civil-registry-section/registry-office-2/cypriot-citizenship-nationality/
+**Source 2 (date):** Koufettas Law, "Cyprus Citizenship & Naturalisation: 2026 Guide," accessed 2026-07-09 — https://koufettaslaw.com/cyprus-citizenship-and-naturalisation/ (explicitly names Russia: "You do not have to give up your current nationality to become Cypriot, which matters a great deal to applicants from the United Kingdom, India, Russia, Lebanon, and South Africa.")
+**Notes:** Naturalization is governed by the Civil Registry Law 141(I)/2002 as amended (most recently late 2023/2024). Standard route requires 7 years' legal residence (or 8 of the last 11 years under the amended regime) plus Greek language proficiency (B1); no clause conditions the grant on release from a prior nationality, and Cyprus does not notify the country of origin of the naturalization. This is a general permissive rule, not an EU/EEA-only carve-out — Russian applicants are treated the same as any other third-country nationals. Voluntary renunciation of Cypriot citizenship is separately possible but not compelled (and is itself barred for those with unmet military service or under criminal sentence — irrelevant to the naturalization-renunciation question here).

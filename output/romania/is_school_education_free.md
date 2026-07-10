@@ -1,6 +1,6 @@
-# <Country> — School education free for residents
+# Romania — School education free for residents
 
-**Value:**
-**Source 1 (date):**
-**Source 2 (date):**
-**Notes:**
+**Value:** Yes, free for residents (private/international schools extra); Romanian-language introductory courses provided alongside mainstream classes for non-Romanian-speaking children, and school records/grading may be provisional until placement testing is complete.
+**Source 1 (2025):** Eurydice — Romania, Funding in Education — https://eurydice.eacea.ec.europa.eu/national-education-systems/romania/funding-education
+**Source 2 (2024):** European Commission, Migrant Integration — "Methodology on Romanian language introductory courses for foreign children" — https://ec.europa.eu/migrant-integration/library-document/methodology-romanian-language-introductory-courses-foreign-children_en
+**Notes:** Public education is free of charge under Law 1/2011 (National Education Law). Compulsory education spans 14 years including two preschool years (ages 4–6) through upper secondary; foreign children whose parents hold a residence permit are enrolled under the same conditions as Romanian citizens, even above normal class-size caps if needed. Non-Romanian-speaking children get a mandated Romanian-language introductory course (216 hours/school year across A1/A2/B1 modules, 6 hours/week) run in parallel with mainstream class attendance; until prior schooling is verified or the child is tested in key subjects, they may attend as unofficial "attendees" not yet on the official school roll — a practical caveat for newly arrived residence-permit families. Course and mainstream enrolment are free regardless of legal status. Compulsory-school pupils also get a 50% discount on local public transport (not full free transport).

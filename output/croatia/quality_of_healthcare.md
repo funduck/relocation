@@ -1,6 +1,6 @@
-# <Country> — Quality of healthcare
+# Croatia — Quality of healthcare
 
-**Value:**
-**Source 1 (date):**
-**Source 2 (date):**
-**Notes:**
+**Value:** Universal, insurance-based (HZZO) — Blue Card holders join the statutory system once employed; DNV holders are exempt from/excluded from HZZO and must hold private insurance. Numbeo Health Care Index 65.0 (2026 mid-year).
+**Source 1 (2026-07-09):** Numbeo, Health Care Index by Country, 2026 Mid-Year — https://www.numbeo.com/health-care/rankings_by_country.jsp
+**Source 2 (2026):** HZZO (Croatian Health Insurance Fund), EHIC/insurance guidance for foreign workers, and Croatia Digital Nomad Visa guidance — https://hzzo.hr/en/en-ehic-card ; https://citizenremote.com/visas/croatia-digital-nomad-visa/
+**Notes:** Blue Card holders, once they start working for a Croatian employer, must register with HZZO for continuous statutory coverage. Digital Nomad Visa holders are explicitly exempt from mandatory HZZO enrolment and are legally required to carry private health insurance (minimum €30,000 coverage) for the full permit duration — the statutory system is effectively closed to them. Numbeo's index is a crowdsourced perception score, not an outcomes measure; no wait-time data found in these sources. National-level figure; regional variation (e.g., better-resourced Zagreb/coastal cities vs. rural areas) not quantified in sources reviewed.
